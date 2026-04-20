@@ -1,0 +1,21 @@
+warning: unused variable: `rpc`
+  --> src/main.rs:16:9
+   |
+16 |     let rpc = RpcClient::new("https://api.devnet.solana.com".to_string());
+   |         ^^^ help: if this is intentional, prefix it with an underscore: `_rpc`
+   |
+   = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: `atlas_observer` (bin "atlas_observer") generated 1 warning (run `cargo fix --bin "atlas_observer" -p atlas_observer` to apply 1 suggestion)
+    Finished `release` profile [optimized] target(s) in 0.24s
+     Running `target/release/atlas_observer`
+
+=== ATLAS: DECENTRALIZED NETWORK ORACLE ===
+INFO Initializing Gossip Discovery (Devnet)...
+SUCCESS Discovered 1 validators via Gossip.
+
+VALIDATOR IDENTITY                           | TPU ADDRESS          | LATENCY   
+--------------------------------------------------------------------------------
+44pfWd9yz3kxMkVw8PgnQJBaZFbbow2zV9LBpwxELip3 | 127.0.0.1:8009       | TIMEOUT
+
+INFO Atlas Devnet Scan Complete at 01:58:05.

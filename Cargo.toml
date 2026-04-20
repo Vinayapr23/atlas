@@ -1,0 +1,24 @@
+[package]
+name = "atlas_observer"
+version = "1.0.0"
+edition = "2021"
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }
+
+
+solana-sdk = "=2.1.0"
+solana-client = "=2.1.0"
+solana-gossip = "=2.1.0"
+solana-streamer = "=2.1.0"
+solana-net-utils = "=2.1.0"
+
+
+quinn = { version = "0.11", default-features = false, features = ["runtime-tokio", "rustls", "ring"] }
+rustls = { version = "0.23", default-features = false, features = ["ring", "std"] }
+
+anyhow = "1.0"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+chrono = "0.4"
+colored = "2.0"
